@@ -1,3 +1,9 @@
+### Configuring global author information
+```
+git config --global user.name "John Doe"
+git config --global user.email "j.doe@eggplant.io"
+```
+
 ### Initializing a new local repo
 ```
 git init
@@ -6,6 +12,11 @@ git init
 ### Cloning a remote repo
 ```
 git clone <remote_path>                          // you will need an SSL key configured to use the SSL path
+```
+
+### Listing remote repos
+```
+git remote -v                                    // lists the names of any remotes for both fetching and pushing
 ```
 
 ### Checkout branches
@@ -44,4 +55,10 @@ git log --no-decorate --oneline --graph          // displays an abbreviated hist
 ```
 git diff                                         // displays differences between unstaged changes and most recent commit on branch
 git diff --staged                                // includes staged changes in comparison to most recent commit on branch
+```
+
+### Using stash functionality
+```
+git stash -u                                     // stashes all changes to current working directory; reverts to previous commit
+git stash pop                                    // removes last stash from array and applies changes to current working directory
 ```
